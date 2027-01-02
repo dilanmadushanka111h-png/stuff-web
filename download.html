@@ -9,14 +9,14 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="STUFF ALL-IN-ONE">
 <meta property="og:title" content="STUFF ALL-IN-ONE | ENTER THE ABYSS">
-<meta property="og:description" content="ONE APP. A NEW EXPERIENCE. Discover STUFF ALL-IN-ONE.">
+<meta property="og:description" content="Beyond the Surface. Into the Infinite. Enter the Abyss with STUFF ALL-IN-ONE.">
 <meta property="og:url" content="https://stuff-web.onrender.com/download.html">
 <meta property="og:image" content="https://stuff-web.onrender.com/assets/assets/images/logo.png">
 <meta property="og:image:alt" content="STUFF ALL-IN-ONE">
 
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="STUFF ALL-IN-ONE | ENTER THE ABYSS">
-<meta name="twitter:description" content="ONE APP. A NEW EXPERIENCE.">
+<meta name="twitter:description" content="Beyond the Surface. Into the Infinite.">
 <meta name="twitter:image" content="https://stuff-web.onrender.com/assets/assets/images/logo.png">
 <title>STUFF ALL-IN-ONE | ENTER THE ABYSS</title>
 
@@ -216,12 +216,80 @@ body {
   .card { padding:27px 18px 22px; }
   .brand { font-size:23px; }
 }
+
+body::before {
+  content:"";
+  position:fixed;
+  inset:0;
+  pointer-events:none;
+  z-index:0;
+  background:
+    radial-gradient(ellipse at 50% 25%,rgba(57,255,20,.13),transparent 35%),
+    radial-gradient(ellipse at 50% 100%,rgba(0,255,80,.09),transparent 48%);
+}
+.abyss-shadow {
+  position:fixed;
+  z-index:0;
+  pointer-events:none;
+  width:min(75vw,480px);
+  height:90vh;
+  top:5%;
+  left:50%;
+  transform:translateX(-50%);
+  opacity:.48;
+  background:
+    radial-gradient(ellipse at 50% 28%,#17251b 0%,#080b09 36%,transparent 72%);
+  filter:blur(13px);
+  clip-path:polygon(50% 0,76% 13%,91% 38%,100% 100%,0 100%,9% 38%,24% 13%);
+}
+.abyss-shadow:before {
+  content:"";
+  position:absolute;
+  top:25%;
+  left:27%;
+  width:46%;
+  height:3px;
+  background:#39ff14;
+  box-shadow:0 0 12px #39ff14,0 0 30px #39ff14;
+}
+.wrapper { position:relative; z-index:1; }
+.card {
+  border-color:rgba(57,255,20,.32);
+  background:linear-gradient(145deg,rgba(12,19,14,.96),rgba(2,3,3,.98));
+  box-shadow:0 25px 90px #000,0 0 45px rgba(57,255,20,.12);
+  backdrop-filter:blur(12px);
+}
+.brand {
+  text-shadow:0 0 22px rgba(57,255,20,.25);
+}
+.ios {
+  border-color:rgba(57,255,20,.45);
+  color:#d7ffd0;
+  background:rgba(57,255,20,.045);
+}
+.ios:hover {
+  background:rgba(57,255,20,.13);
+  color:#39ff14;
+}
+.download {
+  min-height:60px;
+  letter-spacing:1px;
+  text-transform:uppercase;
+  box-shadow:0 0 28px rgba(57,255,20,.3);
+}
+.top-label { text-shadow:0 0 15px #39ff14; }
+@media(max-width:600px) {
+  body { padding:22px 13px; }
+  .abyss-shadow { width:95vw; opacity:.38; }
+}
+
 </style>
 </head>
 
 <body>
+<div class="abyss-shadow" aria-hidden="true"></div>
 <main class="wrapper">
-  <div class="top-label">THE OFFICIAL APP EXPERIENCE</div>
+  <div class="top-label">ABYSS · STRANGE SHADOW EDITION</div>
 
   <section class="card">
     <img class="logo"
@@ -231,7 +299,7 @@ body {
 
     <h1 class="brand">STUFF <span>ALL-IN-ONE</span></h1>
     <p class="subtitle">
-      Your smarter digital experience.<br>
+      BEYOND THE SURFACE.<br>INTO THE INFINITE.<br>
       Official Store · Digital E-Bill · Live Lalamove Tracking
     </p>
 
@@ -239,11 +307,11 @@ body {
 
     <a class="download" href="./stuff-app.apk"
        download="STUFF_All_In_One.apk">
-      <span>↓</span> DOWNLOAD FOR ANDROID
+      <span>↓</span> ENTER THE HELL · DOWNLOAD APK
     </a>
 
     <a class="ios" href="./index.html">
-      Open iPhone / Web App &nbsp; ↗
+      ENTER THE EXPERIENCE · iPHONE / WEB ↗
     </a>
 
     <div class="details">
@@ -283,7 +351,7 @@ body {
   </section>
 
   <footer class="footer">
-    STUFF ALL-IN-ONE · OFFICIAL DOWNLOAD<br>
+    STUFF ALL-IN-ONE · ENTER THE HELL<br>
     © 2027 STUFF. ALL RIGHTS RESERVED.
   </footer>
 </main>
@@ -291,8 +359,8 @@ body {
 <script>
 async function sharePage() {
   const data = {
-    title: "STUFF ALL-IN-ONE",
-    text: "Download STUFF ALL-IN-ONE – Official App",
+    title: "STUFF ALL-IN-ONE | ENTER THE HELL",
+    text: "ENTER THE HELL. Discover STUFF ALL-IN-ONE — Beyond the Surface. Into the Infinite.",
     url: window.location.href
   };
 
